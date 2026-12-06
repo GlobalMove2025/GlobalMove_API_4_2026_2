@@ -22,12 +22,12 @@
 ## 🔑 User Stories (Backlog do MVP)
 | ID  | User Story                                                                 | Prioridade | Estimativa |
 |-----|-----------------------------------------------------------------------------|------------|------------|
-| US1 | Como analista de dados, quero extrair e tratar os dados de estoque provenientes do ERP ALVO, para garantir uma base de dados confiável, consistente e estruturada para as análises. | Alta |  3 |
-| US2 | Como analista de dados, quero estruturar um modelo de dados dimensional (fatos, dimensões e relacionamentos), para suportar de forma escalável as análises de estoque.| Alta | 3 |
-| US3 | Como analista de dados, quero desenvolver o processo de ETL com regras de transformação claras e rastreáveis, para assegurar qualidade e reprodutibilidade dos dados. | Alta | 3 |
-| US4 | Como gestor de logística, quero visualizar a quantidade total e o valor total de itens em estoque, o estoque médio e os indicadores gerais de giro, para ter uma visão geral e imediata da situação do estoque. | Alta | 2 |
-| US5 | Como gestor de logística, quero visualizar o histórico temporal de entradas e saídas de materiais, para acompanhar a movimentação do estoque ao longo do tempo. | Média | 2 |
-| US6 | Como equipe do projeto, quero versionar os artefatos e o código-fonte em um repositório Git, para garantir organização, controle e transparência ao longo do desenvolvimento. | Média | 2 |
+| US1 | Como gestor de logística, quero contar com uma análise preditiva de consumo, para antecipar necessidades futuras de reposição de materiais. | Média |  3 |
+| US2 | Como analista de estoque, quero identificar automaticamente materiais com risco de obsolescência, para reduzir perdas financeiras associadas a itens parados.| Média | 2 |
+| US3 | Como usuário da plataforma, quero uma interface responsiva, intuitiva e com baixo número de interações, para realizar análises eficientes em diferentes dispositivos. | Alta | 2 |
+| US4 | Como gestor da CPTM, quero que o modelo de dados esteja preparado para integração futura com sistemas corporativos (ERP ALVO), para viabilizar a evolução da solução. | Média  | 2 |
+| US5 | Como equipe do projeto, quero elaborar a documentação técnica completa (dicionário de dados, manual do usuário e arquitetura da solução), para garantir a compreensão e a continuidade do projeto. | Alta | 2 |
+
 
  
 ## 📅 Sprint(s) Relacionadas
