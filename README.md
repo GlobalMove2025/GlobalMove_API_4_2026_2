@@ -101,5 +101,5 @@ O estabelecimento de base para desenvolvimento de análises preditivas e melhori
 |-------------------| ----------- | ------------ |--------------------|
 | 01                | 05/10/2026 | concluído | [MVP](MVP/sp1.md)  |
 | 02                | 02/11/2026 | concluído | [MVP](MVP/sp2.md)  |
-| 03                | 25/11/2026 | Em andamento | [MVP](MVP/sp3.md)  |
-| Feira de Soluções | 03/12/2026 | A fazer | [MVP](MVP/sp3.md)  |
+| 03                | 07/12/2026 | concluído | [MVP](MVP/sp3.md)  |
+| Feira de Soluções | 03/12/2026 | concluído | [MVP](MVP/sp3.md)  |
