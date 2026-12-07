@@ -13,7 +13,7 @@
 ---
 
 ## 👥 Personas / Usuários-Alvo
-- **Gestor da CTPM Leandro** 
+- **Gestor da CTPM: Leandro** 
 
 
 
