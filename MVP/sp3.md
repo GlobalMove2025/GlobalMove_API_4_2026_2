@@ -59,6 +59,8 @@
 
 ## 📂 Anexos / Evidências
 # <img src="blob:chrome-untrusted://media-app/6acdf05c-2409-4992-9cbe-12c9a4da2d53" alt="WhatsApp Image 2026-12-06 at 16.43.52.jpeg"/><img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/c5033271-004f-4cfd-ba2d-82a76a7708cf" />
+# <img src="blob:chrome-untrusted://media-app/8cb3930f-af4a-4376-a5a5-52b55e3e6d17" alt="WhatsApp Image 2026-12-06 at 16.43.52 (1).jpeg"/><img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/6a837da0-91d3-4232-b0fe-e83c444f0602" />
+
 
 # [Vídeo]() 
 
