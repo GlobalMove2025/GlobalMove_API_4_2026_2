@@ -34,8 +34,6 @@
 ## 📅 Sprint(s) Relacionadas
 | Sprint | Entregas Principais                          | Status   |
 |--------|----------------------------------------------|----------|
-| Sprint | Entregas Principais                          | Status   |
-|--------|----------------------------------------------|----------|
 | 01     | visualizar a quantidade total e o valor total de itens em estoque, o estoque médio e os indicadores gerais de giro, para ter uma visão geral e imediata da situação do estoque. | Concluído|
 | 02     | visualizar o histórico temporal de entradas e saídas de materiais, para acompanhar a movimentação do estoque ao longo do tempo. | Concluído|
 
